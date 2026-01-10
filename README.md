@@ -38,3 +38,44 @@
 |       |                                     | Plank                                        | 45s         |
 |       |                                     | Side Plank                                   | 30s / bên   |
 |       |                                     | Cardio steady (chạy/xe đạp)                  | 20–25 phút  |
+
+
+---
+
+# calis-workout-schedule
+| Day   | Buổi tập                            | Bài tập                                      | Sets × Reps  |
+| ----- | ----------------------------------- | -------------------------------------------- | ------------ |
+| Mon   | PUSH                                | Push-up                                      | 4 × 12–15    |
+|       |                                     | Decline push-up                              | 3 × 10       |
+|       |                                     | Dips                                         | 4 × max      |
+|       |                                     | Pike push-up                                 | 3 × 8–10     |
+|       |                                     | Diamond push-up                              | 3 × 10       |
+|       |                                     | Planche lean                                 | 3 × 20s      |
+| Tue   | PULL                                | Pull-up                                      | 4 × max      |
+|       |                                     | Chin-up                                      | 3 × max      |
+|       |                                     | Australian row                               | 3 × 12       |
+|       |                                     | Negative pull-up                             | 3 × 5        |
+|       |                                     | Towel bicep curl                             | 3 × 12       |
+|       |                                     | Dead hang                                    | 2 × 30s      |
+| Wed   | LEGS                                | Bodyweight squat                             | 4 × 20       |
+|       |                                     | Bulgarian split squat                        | 3 × 10 / bên |
+|       |                                     | Jump squat                                   | 3 × 12       |
+|       |                                     | Nordic ham curl (assisted)                   | 3 × 6        |
+|       |                                     | Single-leg calf raise                        | 3 × 15       |
+| Thu   | SKILL                               | Handstand wall hold                          | 5 × 30s      |
+|       |                                     | Crow pose                                    | 5 × 20s      |
+|       |                                     | L-sit                                        | 4 × 15s      |
+|       |                                     | Scapula pull-up                              | 3 × 10       |
+|       |                                     | Hollow body hold                             | 3 × 30s      |
+| Fri   | FULL BODY                           | Burpee                                       | 3 × 10       |
+|       |                                     | Pull-up                                      | 3 × max      |
+|       |                                     | Push-up                                      | 3 × 15       |
+|       |                                     | Jump lunge                                   | 3 × 12       |
+|       |                                     | Plank                                        | 3 × 45s      |
+| Sat   | Nghỉ                                | —                                            | —            |
+| Sun   | CORE + CARDIO                       | Hanging knee raise                           | 4 × 12       |
+|       |                                     | Russian twist                                | 3 × 20       |
+|       |                                     | Leg raise                                    | 3 × 12       |
+|       |                                     | Mountain climber                             | 3 × 30s      |
+|       |                                     | Cardio steady                                | 20–30 phút   |
+                  
